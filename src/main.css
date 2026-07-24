@@ -1,0 +1,282 @@
+/* main.css - Global styles for D.ONE e-commerce */
+
+/* Import Google Fonts - Inter */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* Reset and global styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cdcdcd;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a5a5a5;
+}
+
+/* Link style resets */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Image handling */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Animation for hover effects */
+.hover-scale {
+  transition: transform 0.3s ease;
+}
+
+.hover-scale:hover {
+  transform: scale(1.05);
+}
+
+/* Custom animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.5s ease-in;
+}
+
+/* Product card hover effect */
+.product-card {
+  transition: all 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Custom button styles */
+.btn-rounded {
+  border-radius: 50px !important;
+}
+
+/* Price display */
+.price {
+  font-weight: 700;
+  color: #2E3B55;
+}
+
+/* Sale price */
+.sale-price {
+  text-decoration: line-through;
+  opacity: 0.6;
+  margin-right: 8px;
+}
+
+/* Custom badge styles */
+.badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 12px;
+  z-index: 2;
+}
+
+.badge-new {
+  background-color: #2E3B55;
+  color: white;
+}
+
+.badge-sale {
+  background-color: #FF6B6B;
+  color: white;
+}
+
+/* Section spacing */
+.section {
+  padding: 60px 0;
+}
+
+/* Featured product styling */
+.featured-product-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 20px;
+  background: linear-gradient(to top, rgba(0,0,0,0.7), rgba(0,0,0,0));
+  color: white;
+  border-radius: 0 0 12px 12px;
+}
+
+/* Footer styling */
+.footer {
+  background-color: #2E3B55;
+  color: white;
+  padding: 40px 0;
+}
+
+.footer-title {
+  color: white;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.footer-links li {
+  margin-bottom: 10px;
+}
+
+/* Newsletter form */
+.newsletter-input {
+  padding: 12px 15px;
+  border-radius: 4px;
+  border: none;
+  width: 100%;
+}
+
+/* Mobile responsiveness adjustments */
+@media (max-width: 768px) {
+  .section {
+    padding: 40px 0;
+  }
+  
+  h1 {
+    font-size: 2rem !important;
+  }
+  
+  h2 {
+    font-size: 1.5rem !important;
+  }
+}
+
+/* Utility classes */
+.text-center {
+  text-align: center;
+}
+
+.mb-0 {
+  margin-bottom: 0;
+}
+
+.mt-0 {
+  margin-top: 0;
+}
+
+.pb-0 {
+  padding-bottom: 0;
+}
+
+.pt-0 {
+  padding-top: 0;
+}
+
+/* Custom chip styles */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  border-radius: 16px;
+  background-color: #f0f0f0;
+  font-size: 0.75rem;
+  font-weight: 500;
+  margin-right: 8px;
+  margin-bottom: 8px;
+}
+
+/* Product category labels */
+.category-label {
+  text-transform: capitalize;
+  font-weight: 500;
+}
+
+/* Social media icons */
+.social-icon {
+  margin-right: 12px;
+  transition: all 0.2s ease;
+}
+
+.social-icon:hover {
+  transform: translateY(-3px);
+  opacity: 0.8;
+}
+
+/* Cart item styles */
+.cart-item {
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+/* Order summary card */
+.order-summary-card {
+  position: sticky;
+  top: 20px;
+}
+
+/* Payment method selection */
+.payment-method {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.payment-method.selected {
+  border-color: #2E3B55;
+  background-color: rgba(46, 59, 85, 0.05);
+}
+
+/* Coupon code field */
+.coupon-field {
+  display: flex;
+  margin-top: 12px;
+}
+
+/* Loading spinner */
+.loading-spinner {
+  display: inline-block;
+  width: 50px;
+  height: 50px;
+  border: 3px solid rgba(0, 0, 0, 0.1);
+  border-radius: 50%;
+  border-top-color: #2E3B55;
+  animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
